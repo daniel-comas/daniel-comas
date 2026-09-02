@@ -3,7 +3,7 @@
 
 <div align="center">
 
-### i'm an aspiring cyber intelligence officer & high school junior
+### i'm an aspiring cyber intelligence officer & high school senior
 ### this is a work in progress 😵‍💫 but here's how to reach out:
 
 [![Linkedin](https://img.shields.io/badge/linkedin-Linkedin?style=for-the-badge&color=%23306ea9&link=https%3A%2F%2Flinkedin.com%2Fin%2Fdanielcomas07)](https://www.linkedin.com/in/daniel-comas/)

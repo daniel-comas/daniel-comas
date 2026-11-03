@@ -29,6 +29,7 @@
 
 ---
 
+<!--
 ## cool places i've been
 
 <div align="center">
@@ -38,7 +39,8 @@
 <td align="center" width="25%">
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Girls_Who_Code_Logo.svg/3840px-Girls_Who_Code_Logo.svg.png" alt="Girls Who Code" width="80" height="80" style="object-fit: contain;"/><br/>
 <b>Girls Who Code</b><br/>
-<sub>jul 2024 - aug 2024</sub>
+<sub>jul 2024 - aug 2024</sub><br/>
+<sub>jul 2026 - aug 2026</sub>
 </td>
 <td width="2%"></td>
 <td align="center" width="25%">
@@ -46,3 +48,4 @@
 <b>Google Code Next</b><br/>
 <sub>oct 2024 - dec 2025</sub>
 </td>
+-->

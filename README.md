@@ -1,14 +1,14 @@
 <!--daniel's friendly reminder on how to comment things out-->
-## hi!! i'm daniel comas
+## hello word!! i'm daniel
 
 <div align="center">
 
-### i'm an aspiring cyber intelligence officer & high school senior
+### i'm a future cs major & high school senior
 ### this is a work in progress 😵‍💫 but here's how to reach out:
 
 [![Linkedin](https://img.shields.io/badge/linkedin-Linkedin?style=for-the-badge&color=%23306ea9&link=https%3A%2F%2Flinkedin.com%2Fin%2Fdanielcomas07)](https://www.linkedin.com/in/daniel-comas/)
 [![Email](https://img.shields.io/badge/email-Email?style=for-the-badge&logo=gmail&color=%23e0e0e0&link=mailto%3Amyahcomas07%40gmail.com)](mailto:myahcomas07@gmail.com)
-[![Instagram](https://img.shields.io/badge/instagram-Instagram?style=for-the-badge&logo=instagram&color=%23b45c89&link=https%3A%2F%2Fwww.instagram.com%2Fdaniellcomas_)](https://www.instagram.com/daniellcomas_)
+[![Instagram](https://img.shields.io/badge/instagram-Instagram?style=for-the-badge&logo=instagram&color=%23b45c89&link=https%3A%2F%2Fwww.instagram.com%2Fdaniellcomas)](https://www.instagram.com/daniellcomas)
 [![GitHub](https://img.shields.io/badge/github-Github?style=for-the-badge&logo=github&color=black&link=https%3A%2F%2Fgithub.com%2Fdaniel-comas)](https://github.com/daniel-comas)
 
 </div>

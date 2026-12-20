@@ -1,5 +1,5 @@
 <!--daniel's friendly reminder on how to comment things out-->
-## hello word!! i'm daniel
+## hello world!! i'm daniel
 
 <div align="center">
 
